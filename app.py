@@ -1,7 +1,6 @@
 # ============================================
 # TABLEAU DE BORD - ANALYSE DU RISQUE D'ABANDON SCOLAIRE
 # Dashboard complet avec statistiques, visualisations et PREDICTION
-# A executer avec : streamlit run dashboard.py
 # ============================================
 
 import streamlit as st
